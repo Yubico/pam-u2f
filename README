@@ -39,6 +39,12 @@ Additionally, Yubico maintains a PPA with up-to-date versions of pam-u2f.
 # dnf install pam-u2f pamu2fcfg
 ----
 
+=== openSUSE
+
+----
+# zypper install pam_u2f
+----
+
 === macOS
 
 ----
@@ -63,6 +69,19 @@ using:
     libpam-dev \
     libssl-dev \
     make \
+    pkg-config
+----
+
+On openSUSE, the dependencies needed to build the source tarball can be
+installed using:
+
+----
+# zypper install --no-recommends \
+    gcc \
+    libfido2-devel \
+    libopenssl-devel \
+    make \
+    pam-devel \
     pkg-config
 ----
 
@@ -126,6 +145,21 @@ On Fedora, the necessary dependencies can be installed using:
     pam-devel
 ----
 
+On openSUSE, the necessary dependencies can be installed using:
+
+----
+# zypper install --no-recommends \
+    asciidoc \
+    autoconf \
+    automake \
+    libfido2-devel \
+    libopenssl-devel \
+    libtool \
+    make \
+    pam-devel \
+    pkg-config
+----
+
 Generate the build system using:
 
 ----
@@ -156,6 +190,20 @@ can be installed using:
     libfido2-dev \
     libpam-dev \
     make \
+    pkg-config
+----
+
+On openSUSE, the minimal set of dependencies needed to build with CMake
+can be installed using:
+
+----
+# zypper install --no-recommends \
+    asciidoc \
+    cmake \
+    gcc \
+    libfido2-devel \
+    make \
+    pam-devel \
     pkg-config
 ----
 
